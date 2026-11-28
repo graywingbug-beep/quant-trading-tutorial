@@ -1,0 +1,13 @@
+# 构建与抓取缓存
+work/
+_source/
+__pycache__/
+*.pyc
+
+# 交付压缩包由 Release 提供，不进入版本库
+*.zip
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
