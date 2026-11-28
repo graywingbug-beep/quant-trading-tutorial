@@ -1,5 +1,8 @@
 # 量化交易教程 · 互动学习网站
 
+> **在线访问**：<https://graywingbug-beep.github.io/quant-trading-tutorial/>
+> **GitHub 仓库**：<https://github.com/graywingbug-beep/quant-trading-tutorial>
+
 一套面向零基础学习者的量化交易教程，依据开源项目 [apachecn/quant-learning](https://github.com/apachecn/quant-learning) 收录的 **236 个 Markdown 文件（177 篇正文 + 59 个栏目页）** 重构而成。
 
 包含两件交付物：
